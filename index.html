@@ -10,6 +10,10 @@
 <body>
 <tw-story><noscript><tw-noscript>JavaScript needs to be enabled to play House of Dynamite.</tw-noscript></noscript></tw-story>
 <tw-storydata name="House of Dynamite" startnode="8" creator="Twine" creator-version="2.12.1" format="Harlowe" format-version="3.3.9" ifid="5A15EE12-0BE5-4D33-8379-C1C33BBF889A" options="" tags="" zoom="1" hidden><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">tw-story {
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-position:center center;
+  background-attachment: fixed;
   background-color: #050a05;
   color: #33ff33;
   font-family: 'Courier New', Courier, monospace;
@@ -47,11 +51,7 @@ tw-story::after {
   z-index: 10;
 }
 
-body {
-	background-image: ("bupkus.jpg");
-	background-repeat: no-repeat;
-	background-size: cover;
-}</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-tag name="header" color="blue"></tw-tag><tw-tag name="no-header" color="green"></tw-tag><tw-tag name="startup" color="yellow"></tw-tag><tw-passagedata pid="1" name="Start - Choose Model" tags="no-header" position="900,800" size="100,100">What AI model do you want assisting you?
+</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-tag name="header" color="blue"></tw-tag><tw-tag name="no-header" color="green"></tw-tag><tw-tag name="startup" color="yellow"></tw-tag><tw-passagedata pid="1" name="Start - Choose Model" tags="no-header" position="900,800" size="100,100">What AI model do you want assisting you?
 
 (set: $real to (random: 1, 2))
 
@@ -101,9 +101,23 @@ body {
 [[Continue To Evaluate the Situation-&gt;NAIR-2]]</tw-passagedata><tw-passagedata pid="8" name="Disclaimer" tags="no-header" position="700,300" size="100,100">Disclaimer Here
 
 [[Setup]]
-</tw-passagedata><tw-passagedata pid="9" name="Setup" tags="no-header" position="1100,300" size="100,100">Setup Here
 
-[[Game Mechanics]]</tw-passagedata><tw-passagedata pid="10" name="Game Mechanics" tags="no-header" position="900,400" size="100,100">Game Mechanics Here
+&lt;sup&gt;(link:&quot;1&quot;)[(dialog: (passage: &quot;Note 1&quot;)&#39;s source, &quot;OK&quot;)]&lt;/sup&gt;</tw-passagedata><tw-passagedata pid="9" name="Setup" tags="no-header" position="1100,300" size="100,100">Setup Here
+
+[[Game Mechanics]]
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src=&quot;bupkus.jpg&quot; width=&quot;6240&quot; height=&quot;4160&quot;&gt;
+=|=
+&lt;img src=&quot;bupkus.jpg&quot; width=&quot;6240&quot; height=&quot;4160&quot;&gt;
+|==|</tw-passagedata><tw-passagedata pid="10" name="Game Mechanics" tags="no-header" position="900,400" size="100,100">Game Mechanics Here
 
 [[Start - Explain Models]] </tw-passagedata><tw-passagedata pid="11" name="Start - Explain Models" tags="no-header" position="900,600" size="100,100">Models Explained Here
 
@@ -366,7 +380,7 @@ Good luck. </tw-passagedata><tw-passagedata pid="13" name="FA-real-NAI" tags="" 
   	[(set: $sec to 0)(set: $min to it + 1)](replace: ?clock)
   [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec]]}]
   </tw-passagedata><tw-passagedata pid="91" name="Time Vars" tags="startup" position="1000,100" size="100,100">(set: $sec to 0)
-(set: $min to 0)</tw-passagedata></tw-storydata>
+(set: $min to 0)</tw-passagedata><tw-passagedata pid="92" name="Note 1" tags="" position="775,525" size="100,100">FFFFFF</tw-passagedata></tw-storydata>
 <script title="Twine engine code" data-main="harlowe">(function(){"use strict";
 var require,define;!function(){var e={},r={};require=function(i){var n=e[i];return n&&(r[i]=n[1].apply(void 0,n[0].map(require)),e[i]=void 0),r[i]},(define=function(r,i,n){if("function"==typeof r)return r();e[r]=[i,n]}).amd=!0}();/*!
  * https://github.com/paulmillr/es6-shim
