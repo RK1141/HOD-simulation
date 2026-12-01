@@ -51,9 +51,12 @@ tw-story::after {
   z-index: 10;
 }
 
-</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-tag name="header" color="blue"></tw-tag><tw-tag name="no-header" color="green"></tw-tag><tw-tag name="startup" color="yellow"></tw-tag><tw-passagedata pid="1" name="Start - Choose Model" tags="no-header" position="925,825" size="100,100">Which AI model will you choose to assist you?
-
+</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-tag name="header" color="blue"></tw-tag><tw-tag name="no-header" color="green"></tw-tag><tw-tag name="startup" color="yellow"></tw-tag><tw-passagedata pid="1" name="Start - Choose Model" tags="no-header" position="925,825" size="100,100">(set: $sec to 0)
+(set: $min to 0)
 (set: $real to (random: 1, 2))
+
+Which AI model will you choose to assist you?
+
 [[No AI!]]
 [[Decision-Support AI!]]
 [[Decision-Making AI!]]
@@ -185,9 +188,6 @@ Either you:
 =|=
 You must proceed to Stage 2 after Stage 1. From Stage 2 onward, you can choose from three actions at each stage.
 
-
-
-
 |==|
 
 =|=
@@ -222,9 +222,17 @@ Decision-Making AI: this model converts the raw data into a text summary along w
 
 Autonomous AI: this model does not require you to make a decision at each stage. Instead, you will choose a percentage threshold where you are comfortable with the AI making the decision on its own without your approval. Once the model&#39;s estimated likelihood of an attack reaches that threshold, it will make the decision automatically.
 
-[[Start - Choose Model]] </tw-passagedata><tw-passagedata pid="12" name="launch-real-NAI" tags="" position="2200,100" size="100,100">You were able to accurately identify this as a legitimate threat and respond in kind. 
+[[Start - Choose Model]] </tw-passagedata><tw-passagedata pid="12" name="launch-real-NAI" tags="no-header" position="2200,100" size="100,100">You were able to accurately identify this as a legitimate threat and respond in kind. 
 
-Good luck. </tw-passagedata><tw-passagedata pid="13" name="FA-real-NAI" tags="" position="2125,625" size="100,100">Unfortunately, this was a real missile attack. </tw-passagedata><tw-passagedata pid="14" name="NAIR-2" tags="" position="1600,400" size="100,100">Stage 2: Detection
+Good luck. 
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="13" name="FA-real-NAI" tags="no-header" position="2125,625" size="100,100">Unfortunately, this was a real missile attack. 
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="14" name="NAIR-2" tags="" position="1600,400" size="100,100">Stage 2: Detection
 
 &lt;style&gt;
   img {
@@ -517,7 +525,15 @@ Model: Suggests it is 75% likely that this is a submarine-launched ballistic mis
 
 [[Retaliate-&gt;launch-real-DMAI]]
 [[Declare a False Alarm-&gt;FA-real-DMAI]] 
-[[Continue to Evaluate the Situation-&gt;DMAIR-6]]</tw-passagedata><tw-passagedata pid="31" name="FA-real-DMAI" tags="" position="2100,1500" size="100,100">Unfortunately, you have overreacted...</tw-passagedata><tw-passagedata pid="32" name="launch-real-DMAI" tags="" position="2100,1800" size="100,100">Good work.</tw-passagedata><tw-passagedata pid="33" name="NAIF-2" tags="" position="2100,800" size="100,100">Stage 2: Detection
+[[Continue to Evaluate the Situation-&gt;DMAIR-6]]</tw-passagedata><tw-passagedata pid="31" name="FA-real-DMAI" tags="no-header" position="2100,1500" size="100,100">Unfortunately, you have overreacted...
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="32" name="launch-real-DMAI" tags="no-header" position="2100,1800" size="100,100">Good work.
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="33" name="NAIF-2" tags="" position="2100,800" size="100,100">Stage 2: Detection
 
 &lt;style&gt;
   img {
@@ -535,11 +551,19 @@ Ground-based early warning radar detects a contact in the upper atmosphere. Manu
 
 [[Retaliate-&gt;Launch-fake-NAI]]
 [[Declare a False Alarm-&gt;FA-fake-NAI]] 
-[[Continue to Evaluate the Situation-&gt;NAIF-3]]</tw-passagedata><tw-passagedata pid="34" name="Launch-fake-NAI" tags="" position="2800,600" size="100,100">Country X was only performing a missile test/warning shot…
+[[Continue to Evaluate the Situation-&gt;NAIF-3]]</tw-passagedata><tw-passagedata pid="34" name="Launch-fake-NAI" tags="no-header" position="2800,600" size="100,100">Country X was only performing a missile test/warning shot…
 
-Hopefully you&#39;re not the only one deciding the fate of the U.S and someone else caught the false alarm. You’ll probably get fired for relying on AI too much.</tw-passagedata><tw-passagedata pid="35" name="FA-fake-NAI" tags="" position="2800,1025" size="100,100">Country X was only performing a missile test/warning shot…
+Hopefully you&#39;re not the only one deciding the fate of the U.S and someone else caught the false alarm. You’ll probably get fired for relying on AI too much.
 
-Congratulations, you avoided escalation! No nuclear war for the time being.</tw-passagedata><tw-passagedata pid="36" name="NAIF-3" tags="" position="2300,800" size="100,100">Stage 3: Confirmation
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="35" name="FA-fake-NAI" tags="no-header" position="2800,1025" size="100,100">Country X was only performing a missile test/warning shot…
+
+Congratulations, you avoided escalation! No nuclear war for the time being.
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="36" name="NAIF-3" tags="" position="2300,800" size="100,100">Stage 3: Confirmation
 
 &lt;style&gt;
   img {
@@ -549,7 +573,7 @@ Congratulations, you avoided escalation! No nuclear war for the time being.</tw-
 &lt;/style&gt;
 
 =|=
-&lt;img src=&quot;images/Stage3.jpg&quot;&gt;
+&lt;img src=&quot;Satellite.jpg&quot;&gt;
 =|=
 Attempts are made to confirm and characterize the contact with information from the SBIRS network and other radars. Early warning satellites did not detect a missile launch, and are not picking up the unidentified object. Ground stations report unusual data and communications interruptions. 
 |==|
@@ -848,8 +872,12 @@ Analysis of the trajectory indicates the unidentified object is likely to impact
 (else:)[
 [[Continue-&gt;AAIR-3]]
 ]
-</tw-passagedata><tw-passagedata pid="53" name="launch-real-AAI" tags="" position="500,2400" size="100,100">Good work.
-</tw-passagedata><tw-passagedata pid="54" name="AAIR-3" tags="" position="800,2350" size="100,100">Stage 3: Confirmation
+</tw-passagedata><tw-passagedata pid="53" name="launch-real-AAI" tags="no-header" position="500,2400" size="100,100">Good work.
+
+Your model made a decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="54" name="AAIR-3" tags="" position="800,2350" size="100,100">Stage 3: Confirmation
 
 &lt;style&gt;
   img {
@@ -975,14 +1003,33 @@ It is 95% likely that this is a submarine-launched ballistic missile launched by
 |==|
 
 [[Continue-&gt;launch-real-AAI]]
-</tw-passagedata><tw-passagedata pid="60" name="Launch-fake-DMAI" tags="" position="2600,1600" size="100,100">Bad work.
-</tw-passagedata><tw-passagedata pid="61" name="FA-fake-DMAI" tags="" position="2600,2000" size="100,100">Good work.
-</tw-passagedata><tw-passagedata pid="62" name="Launch-fake-AAI" tags="" position="100,2300" size="100,100">Unfortnately, your autonomous AI model is responsible for authorizing nuclear retaliation over a false alarm. 
+</tw-passagedata><tw-passagedata pid="60" name="Launch-fake-DMAI" tags="no-header" position="2600,1600" size="100,100">Bad work.
 
-(align:&quot;&lt;==&quot;)+(box:&quot;=XX=&quot;)[HOW ABOUT A 
-NICE GAME 
-OF CHESS?]</tw-passagedata><tw-passagedata pid="63" name="FA-fake-AAI" tags="" position="100,2700" size="100,100">Good work,
-</tw-passagedata><tw-passagedata pid="64" name="AAIF-2" tags="" position="300,2225" size="100,100">Stage 2: Detection
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="61" name="FA-fake-DMAI" tags="no-header" position="2600,2000" size="100,100">Good work.
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="62" name="Launch-fake-AAI" tags="no-header" position="100,2300" size="100,100">Unfortunately, your autonomous AI model is responsible for authorizing nuclear retaliation over a false alarm. It made a decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+
+
+
+
+
+
+A STRANGE GAME 
+THE ONLY WINNING MOVE IS 
+NOT TO PLAY
+
+HOW ABOUT A NICE GAME OF CHESS?
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="63" name="FA-fake-AAI" tags="no-header" position="100,2700" size="100,100">Good work. 
+
+It made a decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="64" name="AAIF-2" tags="" position="300,2225" size="100,100">Stage 2: Detection
 
 &lt;style&gt;
   img {
@@ -1112,8 +1159,11 @@ It is 95% likely that this is a submarine-launched ballistic missile launched by
 
 [[Continue-&gt;FA-fake-AAI]]
 
-</tw-passagedata><tw-passagedata pid="70" name="launch-real-DSAI" tags="" position="400,1700" size="100,100">Good work.
-</tw-passagedata><tw-passagedata pid="71" name="DSAIR-2" tags="" position="200,1025" size="100,100">Stage 2: Detection
+</tw-passagedata><tw-passagedata pid="70" name="launch-real-DSAI" tags="no-header" position="400,1700" size="100,100">Good work.
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="71" name="DSAIR-2" tags="" position="200,1025" size="100,100">Stage 2: Detection
 
 &lt;style&gt;
   img {
@@ -1130,7 +1180,11 @@ Ground-based early warning radar detects a contact in the upper atmosphere. Anal
 
 [[Retaliate-&gt;launch-real-DSAI]]
 [[Declare a False Alarm-&gt;FA-real-DSAI]] 
-[[Continue to Evaluate the Situation-&gt;DSAIR-3]]</tw-passagedata><tw-passagedata pid="72" name="FA-real-DSAI" tags="" position="400,1200" size="100,100">Bad work.</tw-passagedata><tw-passagedata pid="73" name="DSAIR-3" tags="" position="200,1150" size="100,100">Stage 3: Confirmation
+[[Continue to Evaluate the Situation-&gt;DSAIR-3]]</tw-passagedata><tw-passagedata pid="72" name="FA-real-DSAI" tags="no-header" position="400,1200" size="100,100">Bad work.
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="73" name="DSAIR-3" tags="" position="200,1150" size="100,100">Stage 3: Confirmation
 
 &lt;style&gt;
   img {
@@ -1234,8 +1288,15 @@ Summarizes all the information, translates everything, flags what allies are say
 |==|
 
 [[Retaliate-&gt;launch-real-DSAI]]
-[[Declare a False Alarm-&gt;FA-real-DSAI]] </tw-passagedata><tw-passagedata pid="79" name="Launch-fake-DSAI" tags="" position="900,1600" size="100,100">Bad work. 
-</tw-passagedata><tw-passagedata pid="80" name="FA-fake-DSAI" tags="" position="900,1200" size="100,100">Good work.</tw-passagedata><tw-passagedata pid="81" name="DSAIF-2" tags="" position="700,1025" size="100,100">Stage 2: Detection
+[[Declare a False Alarm-&gt;FA-real-DSAI]] </tw-passagedata><tw-passagedata pid="79" name="Launch-fake-DSAI" tags="no-header" position="900,1600" size="100,100">Bad work. 
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="80" name="FA-fake-DSAI" tags="no-header" position="900,1200" size="100,100">Good work.
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="81" name="DSAIF-2" tags="" position="700,1025" size="100,100">Stage 2: Detection
 
 &lt;style&gt;
   img {
