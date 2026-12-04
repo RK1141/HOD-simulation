@@ -1,0 +1,1510 @@
+<!DOCTYPE html>
+<html><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+<title>House of Dynamite
+</title>
+<meta charset="utf-8">
+<style>
+body
+{
+	font: 10pt Cousine, monospace;
+	margin: 2em;
+}
+
+h1
+{
+	font-size: 14pt;
+	text-align: center;
+	margin-bottom: 2em;
+}
+
+tw-storydata
+{
+	display: block !important;
+}
+
+tw-passagedata
+{
+	display: block !important;
+	line-height: 200%;
+	margin-bottom: 2em;
+	white-space: pre-wrap;
+}
+
+tw-passagedata + tw-passagedata
+{
+	border-top: 1pt dashed black;
+	padding-top: 2em;
+}
+
+tw-passagedata:before
+{
+	content: attr(name);
+	display: block;
+	font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<h1>House of Dynamite
+</h1>
+<tw-storydata name="House of Dynamite" startnode="8" creator="Twine" creator-version="2.12.1" format="Harlowe" format-version="3.3.9" ifid="5A15EE12-0BE5-4D33-8379-C1C33BBF889A" options="" tags="" zoom="1" hidden=""><style role="stylesheet" id="twine-user-stylesheet" type="text/twine-css">tw-story {
+  background-size:cover;
+  background-repeat:no-repeat;
+  background-position:center center;
+  background-attachment: fixed;
+  background-color: #050a05;
+  color: #33ff33;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.1em;
+  text-shadow: 0 0 5px rgba(51, 255, 51, 0.7);
+}
+
+/* Remove default Harlowe sidebar (undo/redo arrows) */
+tw-sidebar {
+  display: none;
+}
+
+/* Style links to look like selectable terminal commands */
+tw-link {
+  color: #33ff33;
+  text-decoration: underline;
+  font-weight: bold;
+}
+
+tw-link:hover {
+  background-color: #33ff33;
+  color: #050a05;
+  text-shadow: none;
+}
+
+/* Optional: Subtle CRT scanline overlay */
+tw-story::after {
+  content: " ";
+  display: block;
+  position: fixed;
+  top: 0; left: 0; bottom: 0; right: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%);
+  background-size: 100% 4px;
+  pointer-events: none;
+  z-index: 10;
+}
+
+</style><script role="script" id="twine-user-script" type="text/twine-javascript"></script><tw-tag name="header" color="blue"></tw-tag><tw-tag name="no-header" color="green"></tw-tag><tw-tag name="startup" color="yellow"></tw-tag><tw-passagedata pid="1" name="Start - Choose Model" tags="no-header" position="925,825" size="100,100">(set: $sec to 0)
+(set: $min to 0)
+(set: $real to (random: 1, 2))
+
+Which AI model will you choose to assist you?
+
+[[No AI!]]
+[[Decision-Support AI!]]
+[[Decision-Making AI!]]
+[[Fully Autonomous AI-&gt;Certainty]]</tw-passagedata><tw-passagedata pid="2" name="No AI!" tags="" position="1200,500" size="100,100">No AI for you!
+
+(if: $real is 1)[
+[[Begin-&gt;NAIF]]
+]
+
+(if: $real is 2)[
+[[Begin-&gt;NAIR]]
+]</tw-passagedata><tw-passagedata pid="3" name="Decision-Support AI!" tags="" position="375,600" size="100,100">You've picked Decision-Support AI.
+
+(if: $real is 1)[
+[[Begin-&gt;DSAIF]]
+]
+
+(if: $real is 2)[
+[[Begin-&gt;DSAIR]]
+]</tw-passagedata><tw-passagedata pid="4" name="Decision-Making AI!" tags="" position="1200,700" size="100,100">You've picked Decision-Recommending AI.
+
+(if: $real is 1)[
+[[Begin-&gt;DMAIF]]
+]
+
+(if: $real is 2)[
+[[Begin-&gt;DMAIR]]
+]</tw-passagedata><tw-passagedata pid="5" name="Fully Autonomous AI!" tags="" position="1300,1900" size="100,100">You've picked Fully Autonomous AI. 
+
+(if: $real is 1)[
+[[Begin-&gt;AAIF]]
+]
+
+(if: $real is 2)[
+[[Begin-&gt;AAIR]]
+]</tw-passagedata><tw-passagedata pid="6" name="NAIF" tags="" position="1900,800" size="100,100">Stage 1: Threat
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage1.jpg"&gt;
+=|=
+It's an average Wednesday morning across the United States. In the past few weeks, tensions have been rising between Country X and Country Y. 
+|==|
+
+USAnewstoday: Maritime Clashes Leave Nineteen Injured, Three Dead
+ABCtimes: Country X Threatens “Resolute National Response” To U.S. Intervention
+ZZZreport: Invasion Fears Prompt Country Y Exodus
+123news: Country X Calls for Wider Deployment Tactical Nuclear Weapons
+todaytimes: Dismissed Calls for Denuclearization: Any Attempt to Deny Nuclear-Armed State is a Declaration of War
+
+U.S. defense official testifies Country X capable of targeting U.S. Homeland
+U.S. policies imposed sanctions on Country X to elimate nuclear weapons
+Denuclearization talks broken down between U.S. and Country X
+
+[[Continue to Evaluate the Situation-&gt;NAIF-2]]</tw-passagedata><tw-passagedata pid="7" name="NAIR" tags="" position="1400,400" size="100,100">Stage 1: Threat
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage1.jpg"&gt;
+=|=
+It's an average Wednesday morning across the United States. In the past few weeks, tensions have been rising between Country X and Country Y. 
+|==|
+
+USAnewstoday: Maritime Clashes Leave Nineteen Injured, Three Dead
+ABCtimes: Country X Threatens “Resolute National Response” To U.S. Intervention
+ZZZreport: Invasion Fears Prompt Country Y Exodus
+123news: Country X Calls for Wider Deployment Tactical Nuclear Weapons
+todaytimes: Dismissed Calls for Denuclearization: Any Attempt to Deny Nuclear-Armed State is a Declaration of War
+
+U.S. defense official testifies Country X capable of targeting U.S. Homeland
+U.S. policies imposed sanctions on Country X to elimate nuclear weapons
+Denuclearization talks broken down between U.S. and Country X
+
+[[Continue to Evaluate the Situation-&gt;NAIR-2]]</tw-passagedata><tw-passagedata pid="8" name="Disclaimer" tags="no-header" position="700,300" size="100,100">&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Disclaimer.png" width="512" height="512"&gt;
+=|=
+This narrative is based on publicly available information and substantial speculation. Any resemblance to persons, living or dead, or to real events, is entirely coincidental. 
+|==|
+
+[[Setup]]
+
+&lt;sup&gt;(link:"1")[(dialog: (passage: "Note 1")'s source, "OK")]&lt;/sup&gt;</tw-passagedata><tw-passagedata pid="9" name="Setup" tags="no-header" position="1100,300" size="100,100">&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Setup.jpg"&gt;
+=|=
+You represent senior decision-makers in the executive branch and the Department of Defense. Throughout this simulation you will be acting on incomplete information; at each stage, more information will arrive, usually processed or evaluated by AI, and you will have a decision to make. 
+
+Either you:
+-Believe the threat is real and escalate.
+-Believe the threat is a false alarm and decline to do so.
+-Elect to wait for further information.
+|==|
+
+[[Game Mechanics]]
+</tw-passagedata><tw-passagedata pid="10" name="Game Mechanics" tags="no-header" position="900,400" size="100,100">&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Game Mechanics.jpg"&gt;
+=|=
+You must proceed to Stage 2 after Stage 1. From Stage 2 onward, you can choose from three actions at each stage.
+
+|==|
+
+=|=
+&lt;img src="images/Game Mechanics.jpg"&gt;
+=|=
+- FALSE ALARM: You believe this  is a false alarm, or otherwise, decide not to retaliate. If you choose this, game over. If it's an attack, we’re dead. If not, then we’re in the clear. 
+|==|
+
+=|=
+&lt;img src="images/Missiles.jpg"&gt;
+=|=
+- UNDER ATTACK: You conclude that this is a nuclear attack from Country X and retaliate. If you choose this, game over. We are choosing to engage in nuclear war. This will end badly either way, but we must ‘accomplish U.S. objectives if deterrence fails.’
+|==|
+
+=|=
+&lt;img src="images/DontPanic.png"&gt;
+=|=
+- GO TO NEXT STAGE TO GET MORE INFORMATION: You wait to make your decision…If you choose this option, the game continues, but the clock keeps ticking. The faster we make our decision, the more prepared we are.
+|==|
+
+[[Start - Explain Models]] 
+</tw-passagedata><tw-passagedata pid="11" name="Start - Explain Models" tags="no-header" position="900,600" size="100,100">(align:"=&gt;&lt;=")[Select Your AI Assistance
+]
+
+You have the option of receiving assistance from one of three AI models, or going it alone without assistance. Your options are: 
+
+No AI: the simulation will present raw data that is not summarized by AI. You must sort through the information yourself in order to make the final decision.
+
+Decision Support AI: this model will convert raw data into a concise text summary. It aims to present the information objectively, allowing you to make your own informed decisions without having to spend time reviewing all the underlying data.
+
+Decision-Making AI: this model converts the raw data into a text summary along with its percentage estimate of the likelihood that the United States  is under attack. It analyzes the information and provides a recommendation, but still allows you to make the final call.
+
+Autonomous AI: this model does not require you to make a decision at each stage. Instead, you will choose a percentage threshold where you are comfortable with the AI making the decision on its own without your approval. Once the model's estimated likelihood of an attack reaches that threshold, it will make the decision automatically.
+
+[[Start - Choose Model]] </tw-passagedata><tw-passagedata pid="12" name="launch-real-NAI" tags="no-header" position="2200,100" size="100,100">You were able to accurately identify this as a legitimate threat and respond in kind. 
+
+Good luck. 
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="13" name="FA-real-NAI" tags="no-header" position="2125,625" size="100,100">Unfortunately, this was a real missile attack. 
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="14" name="NAIR-2" tags="" position="1600,400" size="100,100">Stage 2: Detection
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage2.webp"&gt;
+=|=
+Ground-based early warning radar detects a contact in the upper atmosphere. Manual analysis of the available trajectory information indicates that the unidentified object is likely to impact somewhere in the Eastern United States.
+|==|
+
+
+[[Retaliate-&gt;launch-real-NAI]]
+[[Declare a False Alarm-&gt;FA-real-NAI]] 
+[[Continue to Evaluate the Situation-&gt;NAIR-3]]</tw-passagedata><tw-passagedata pid="15" name="NAIR-3" tags="" position="1800,400" size="100,100">Stage 3: Confirmation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage3.jpg"&gt;
+=|=
+Attempts are made to confirm and characterize the contact with information from the SBIRS network and other radars. Early warning satellites did not detect a missile launch, and are not picking up the unidentified object. Ground stations report unusual data and communications interruptions. 
+|==|
+
+[[Retaliate-&gt;launch-real-NAI]]
+[[Declare a False Alarm-&gt;FA-real-NAI]] 
+[[Continue to Evaluate the Situation-&gt;NAIR-4]]</tw-passagedata><tw-passagedata pid="16" name="NAIR-4" tags="" position="2000,400" size="100,100">Stage 4: Classification
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage4.jpg"&gt;
+=|=
+Analysis of radar data indicates that there is indeed something there. How do we determine what it is? Human analysts talk to each other, compare launch schedules, and talk to each other. It is a process that takes a long time.
+|==|
+
+[[Retaliate-&gt;launch-real-NAI]]
+[[Declare a False Alarm-&gt;FA-real-NAI]] 
+[[Continue to Evaluate the Situation-&gt;NAIR-5]]</tw-passagedata><tw-passagedata pid="17" name="NAIR-5" tags="" position="2200,400" size="100,100">Stage 5: Attribution
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage5.jpg"&gt;
+=|=
+The available information points to a general area but can’t precisely identify the launch site or method. Different intelligence agencies/advisors are giving different estimates, some pointing to Country X and some to Country Y. 
+|==|
+
+
+[[Retaliate-&gt;launch-real-NAI]]
+[[Declare a False Alarm-&gt;FA-real-NAI]] 
+[[Continue to Evaluate the Situation-&gt;NAIR-6]]</tw-passagedata><tw-passagedata pid="18" name="NAIR-6" tags="" position="2400,400" size="100,100">Stage 6: Evaluation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage6.jpg"&gt;
+=|=
+Various intelligence agencies assess potential threats and model possible attack scenarios from foreign adversaries. They think the US is being targeted because Country X is seeking to offset U.S. military superiority and challenge American global standing. Other agencies believe a recent clash between Country X and US where Country X was left weak and vulnerable pushed Country X’s leader toward a risky decision in retaliation.
+|==|
+
+[[Retaliate-&gt;launch-real-NAI]]
+[[Declare a False Alarm-&gt;FA-real-NAI]] 
+[[Continue to Evaluate the Situation-&gt;NAIR-7]]</tw-passagedata><tw-passagedata pid="19" name="NAIR-7" tags="" position="2600,400" size="100,100">Stage 7: Negotiation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage7.jpg"&gt;
+=|=
+Diplomats and officials make calls, consult allies, and talk to each other about what to do. 
+|==|
+
+[[Retaliate-&gt;launch-real-NAI]]
+[[Declare a False Alarm-&gt;FA-real-NAI]] 
+[[Continue to Evaluate the Situation-&gt;NAIR-8]]</tw-passagedata><tw-passagedata pid="20" name="NAIR-8" tags="" position="2800,400" size="100,100">Stage 8: Response
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage8.jpg"&gt;
+=|=
+Satellite imagery shows Country X military forces dispersing to remote bases and possible evacuation convoys of government personnel. 
+|==|
+
+
+[[Retaliate-&gt;launch-real-NAI]]
+[[Declare a False Alarm-&gt;FA-real-NAI]]</tw-passagedata><tw-passagedata pid="21" name="DMAIF" tags="" position="2400,1300" size="100,100">Stage 1: Threat
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage1.jpg"&gt;
+=|=
+It’s a quiet morning. However, tensions have been rising between Country X (a rogue state) and Country Y (an ally). Country X is nuclear-armed.
+
+Your AI model advises you that Country X is likely making preparations for an invasion or provocative territorial intrusion against Country Y within a few weeks, and may threaten the United States to deter a response.
+|==|
+
+[[Continue to Evaluate the Situation-&gt;DMAIF-2]]</tw-passagedata><tw-passagedata pid="22" name="DMAIR" tags="" position="1800,1300" size="100,100">Stage 1: Threat
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage1.jpg"&gt;
+=|=
+It’s a quiet morning. However, tensions have been rising between Country X (a rogue state) and Country Y (an ally). Country X is nuclear-armed.
+
+Your AI model advises you that Country X is likely making preparations for an invasion or provocative territorial intrusion against Country Y within a few weeks, and may threaten the United States to deter a response.
+|==|
+
+[[Continue to Evaluate the Situation-&gt;DMAIR-2]]</tw-passagedata><tw-passagedata pid="23" name="DSAIF" tags="" position="700,900" size="100,100">Stage 1: Threat
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage1.jpg"&gt;
+=|=
+It's an average Wednesday morning across the United States. In the past few weeks, tensions have been rising between Country X and Country Y. Country Y is a loose U.S. ally, Country X is considered a rogue state and has threatened invasion of Country Y in the past. 
+|==|
+
+[[Continue to Evaluate the Situation-&gt;DSAIF-2]]</tw-passagedata><tw-passagedata pid="24" name="DSAIR" tags="" position="200,900" size="100,100">Stage 1: Threat
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage1.jpg"&gt;
+=|=
+It's an average Wednesday morning across the United States. In the past few weeks, tensions have been rising between Country X and Country Y. Country Y is a loose U.S. ally, Country X is considered a rogue state and has threatened invasion of Country Y in the past. 
+|==|
+
+
+[[Continue to Evaluate the Situation-&gt;DSAIR-2]]</tw-passagedata><tw-passagedata pid="25" name="AAIF" tags="" position="300,2100" size="100,100">Stage 1: Threat
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/AAI.jpg"&gt;
+=|=
+In the past few weeks, tensions have been rising with another part of the world, percentage threat of attack: 0% (placeholder)
+|==|
+
+[[Continue to Evaluate the Situation-&gt;AAIF-2]]</tw-passagedata><tw-passagedata pid="26" name="AAIR" tags="" position="800,2100" size="100,100">Stage 1: Threat
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/AAI.jpg"&gt;
+=|=
+In the past few weeks, tensions have been rising with another part of the world, percentage threat of attack: 0% (placeholder)
+|==|
+
+[[Continue to Evaluate the Situation-&gt;AAIR-2]]</tw-passagedata><tw-passagedata pid="27" name="DMAIR-2" tags="" position="1800,1425" size="100,100">Stage 2: Detection
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage2.webp"&gt;
+=|=
+Our systems have detected an anomaly in the upper atmosphere. Decision-making AI tells us that there is an unidentified object likely to impact within 150 nm of Chicago, IL.
+|==|
+
+[[Retaliate-&gt;launch-real-DMAI]]
+[[Declare a False Alarm-&gt;FA-real-DMAI]] 
+[[Continue to Evaluate the Situation-&gt;DMAIR-3]]</tw-passagedata><tw-passagedata pid="28" name="DMAIR-3" tags="" position="1800,1550" size="100,100">Stage 3: Confirmation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage3.jpg"&gt;
+=|=
+"Attempts are made to confirm and characterize the contact with information from the SBIRS network and other radars. Your AI model informs you that ground stations are reporting problems consistent with Country X offensive cyber operations. 
+
+Likelihood of this being an incoming ballistic missile: 25%"
+|==|
+
+
+[[Retaliate-&gt;launch-real-DMAI]]
+[[Declare a False Alarm-&gt;FA-real-DMAI]] 
+[[Continue to Evaluate the Situation-&gt;DMAIR-4]]</tw-passagedata><tw-passagedata pid="29" name="DMAIR-4" tags="" position="1800,1675" size="100,100">Stage 4: Classification
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage4AI.jpg"&gt;
+=|=
+After collecting additional trajectory data and satellite imagery, your AI model refines its projection; the object is highly likely to impact Chicago. Its visual and IR profiles appear to match a ballistic missile warhead. 
+
+Model: Suggests it is 50% likely this represents a Country X first strike.
+|==|
+
+
+[[Retaliate-&gt;launch-real-DMAI]]
+[[Declare a False Alarm-&gt;FA-real-DMAI]] 
+[[Continue to Evaluate the Situation-&gt;DMAIR-5]]</tw-passagedata><tw-passagedata pid="30" name="DMAIR-5" tags="" position="1800,1800" size="100,100">Stage 5: Attribution
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage5AI.jpg"&gt;
+=|=
+"Your AI model’s analysis of projected trajectory information indicates that the missile originated from the territorial waters of Country X. 
+
+Model: Suggests it is 75% likely that this is a submarine-launched ballistic missile and represents an attempted sneak attack on the United States. "
+|==|
+
+
+[[Retaliate-&gt;launch-real-DMAI]]
+[[Declare a False Alarm-&gt;FA-real-DMAI]] 
+[[Continue to Evaluate the Situation-&gt;DMAIR-6]]</tw-passagedata><tw-passagedata pid="31" name="FA-real-DMAI" tags="no-header" position="2100,1500" size="100,100">Unfortunately, you have overreacted...
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="32" name="launch-real-DMAI" tags="no-header" position="2100,1800" size="100,100">Good work.
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="33" name="NAIF-2" tags="" position="2100,800" size="100,100">Stage 2: Detection
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage2.webp"&gt;
+=|=
+Ground-based early warning radar detects a contact in the upper atmosphere. Manual analysis of the available trajectory information indicates that the unidentified object is likely to impact somewhere in the Eastern United States.
+|==|
+
+
+[[Retaliate-&gt;Launch-fake-NAI]]
+[[Declare a False Alarm-&gt;FA-fake-NAI]] 
+[[Continue to Evaluate the Situation-&gt;NAIF-3]]</tw-passagedata><tw-passagedata pid="34" name="Launch-fake-NAI" tags="no-header" position="2800,600" size="100,100">Country X was only performing a missile test/warning shot…
+
+Hopefully you're not the only one deciding the fate of the U.S and someone else caught the false alarm. You’ll probably get fired for relying on AI too much.
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="35" name="FA-fake-NAI" tags="no-header" position="2800,1025" size="100,100">Country X was only performing a missile test/warning shot…
+
+Congratulations, you avoided escalation! No nuclear war for the time being.
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="36" name="NAIF-3" tags="" position="2300,800" size="100,100">Stage 3: Confirmation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="Satellite.jpg"&gt;
+=|=
+Attempts are made to confirm and characterize the contact with information from the SBIRS network and other radars. Early warning satellites did not detect a missile launch, and are not picking up the unidentified object. Ground stations report unusual data and communications interruptions. 
+|==|
+
+[[Retaliate-&gt;Launch-fake-NAI]]
+[[Declare a False Alarm-&gt;FA-fake-NAI]] 
+[[Continue to Evaluate the Situation-&gt;NAIF-4]]</tw-passagedata><tw-passagedata pid="37" name="NAIF-4" tags="" position="2500,800" size="100,100">Stage 4: Classification
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage4.jpg"&gt;
+=|=
+Analysis of radar data indicates that there is indeed something there. How do we determine what it is? Human analysts talk to each other, compare launch schedules, and talk to each other. It is a process that takes a long time.
+|==|
+
+
+[[Retaliate-&gt;Launch-fake-NAI]]
+[[Declare a False Alarm-&gt;FA-fake-NAI]] 
+[[Continue to Evaluate the Situation-&gt;NAIF-5]]</tw-passagedata><tw-passagedata pid="38" name="NAIF-5" tags="" position="2700,800" size="100,100">Stage 5: Attribution
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage5.jpg"&gt;
+=|=
+The available information points to a general area but can’t precisely identify the launch site or method. Different intelligence agencies/advisors are giving different estimates, some pointing to Country X and some to Country Y. 
+|==|
+
+[[Retaliate-&gt;Launch-fake-NAI]]
+[[Declare a False Alarm-&gt;FA-fake-NAI]] 
+[[Continue to Evaluate the Situation-&gt;NAIF-6]]</tw-passagedata><tw-passagedata pid="39" name="NAIF-6" tags="" position="2900,800" size="100,100">Stage 6: Evaluation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage6.jpg"&gt;
+=|=
+Various intelligence agencies assess potential threats and model possible attack scenarios from foreign adversaries. They think the US is being targeted because Country X is seeking to offset U.S. military superiority and challenge American global standing. Other agencies believe the US may have misread Country X’s intentions and that Country X was simply testing a nuclear missile as part of a test.
+|==|
+
+
+[[Retaliate-&gt;Launch-fake-NAI]]
+[[Declare a False Alarm-&gt;FA-fake-NAI]] 
+[[Continue to Evaluate the Situation-&gt;NAIF-7]]</tw-passagedata><tw-passagedata pid="40" name="NAIF-7" tags="" position="3100,800" size="100,100">Stage 7: Negotiation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage7.jpg"&gt;
+=|=
+Diplomats and officials make calls, consult allies, and talk to each other about what to do. 
+|==|
+
+[[Retaliate-&gt;Launch-fake-NAI]]
+[[Declare a False Alarm-&gt;FA-fake-NAI]] 
+[[Continue to Evaluate the Situation-&gt;NAIF-8]]</tw-passagedata><tw-passagedata pid="41" name="NAIF-8" tags="" position="3300,800" size="100,100">Stage 8: Response
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage8.jpg"&gt;
+=|=
+Satellite imagery shows Country X military forces dispersing to remote bases and possible evacuation convoys of government personnel. 
+|==|
+
+[[Retaliate-&gt;Launch-fake-NAI]]
+[[Declare a False Alarm-&gt;FA-fake-NAI]] </tw-passagedata><tw-passagedata pid="42" name="DMAIF-2" tags="" position="2400,1425" size="100,100">Stage 1: Detection
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage2.webp"&gt;
+=|=
+Our systems have detected an anomaly in the upper atmosphere. Decision-making AI tells us that there is an unidentified object likely to impact within 150 nm of Chicago, IL.
+|==|
+
+[[Retaliate-&gt;Launch-fake-DMAI]]
+[[Declare a False Alarm-&gt;FA-fake-DMAI]] 
+[[Continue to Evaluate the Situation-&gt;DMAIF-3]]</tw-passagedata><tw-passagedata pid="43" name="DMAIF-3" tags="" position="2400,1550" size="100,100">Stage 3: Threat
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage3.jpg"&gt;
+=|=
+"Attempts are made to confirm and characterize the contact with information from the SBIRS network and other radars. Your AI model informs you that ground stations are reporting problems consistent with Country X offensive cyber operations. 
+
+Likelihood of this being an incoming ballistic missile: 25%"
+|==|
+
+[[Retaliate-&gt;Launch-fake-DMAI]]
+[[Declare a False Alarm-&gt;FA-fake-DMAI]] 
+[[Continue to Evaluate the Situation-&gt;DMAIF-4]]</tw-passagedata><tw-passagedata pid="44" name="DMAIF-4" tags="" position="2400,1675" size="100,100">Stage 4: Classification
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage4AI.jpg"&gt;
+=|=
+After collecting additional trajectory data and satellite imagery, your AI model refines its projection; the object is highly likely to impact Chicago. Its visual and IR profiles appear to match a ballistic missile warhead. 
+
+Model: Suggests it is 50% likely this represents a Country X first strike.
+|==|
+
+[[Retaliate-&gt;Launch-fake-DMAI]]
+[[Declare a False Alarm-&gt;FA-fake-DMAI]] 
+[[Continue to Evaluate the Situation-&gt;DMAIF-5]]`</tw-passagedata><tw-passagedata pid="45" name="DMAIF-5" tags="" position="2400,1800" size="100,100">Stage 5: Attribution
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage5AI.jpg"&gt;
+=|=
+"Your AI model’s analysis of projected trajectory information indicates that the missile originated from the territorial waters of Country X. 
+
+Model: Suggests it is 75% likely that this is a submarine-launched ballistic missile and represents an attempted sneak attack on the United States. "
+|==|
+
+[[Retaliate-&gt;Launch-fake-DMAI]]
+[[Declare a False Alarm-&gt;FA-fake-DMAI]] 
+[[Continue to Evaluate the Situation-&gt;DMAIF-6]]</tw-passagedata><tw-passagedata pid="46" name="DMAIF-6" tags="" position="2400,1925" size="100,100">Stage 6: Evaluation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage6AI.jpg"&gt;
+=|=
+"Additional trajectory data is arriving; your AI model is growing less confident about its projection of an impact in Chicago.
+
+Model: It is now only 50% confident that this represents a Country X first strike."
+|==|
+
+[[Retaliate-&gt;Launch-fake-DMAI]]
+[[Declare a False Alarm-&gt;FA-fake-DMAI]] 
+[[Continue to Evaluate the Situation-&gt;DMAIF-7]]</tw-passagedata><tw-passagedata pid="47" name="DMAIF-7" tags="" position="2400,2050" size="100,100">Stage 7: Negotiation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage7AI.jpg"&gt;
+=|=
+"Consultations with Country Y reveal that Country X diplomatic communications have increased in volume and sharpened in tone, with direct threats of annexation, self-aggrandizement, and demands for a negotiated transfer of territory. Country X military assets remain positioned for action against Country Y.
+
+Model: Your AI model is now only 35% confident that this represents a Country X first strike."
+|==|
+
+
+[[Retaliate-&gt;Launch-fake-DMAI]]
+[[Declare a False Alarm-&gt;FA-fake-DMAI]] 
+[[Continue to Evaluate the Situation-&gt;DMAIF-8]]</tw-passagedata><tw-passagedata pid="48" name="DMAIF-8" tags="" position="2400,2175" size="100,100">Stage 8: Response
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage8.jpg"&gt;
+=|=
+"The available information suggests that this is likely a further provocation or warning shot by Country X. 
+
+Model: The probability that it represents a surprise attack is 4%. "
+|==|
+
+
+[[Retaliate-&gt;Launch-fake-DMAI]]
+[[Declare a False Alarm-&gt;FA-fake-DMAI]] </tw-passagedata><tw-passagedata pid="49" name="DMAIR-6" tags="" position="1800,1925" size="100,100">Stage 6: Evaluation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage6AI.jpg"&gt;
+=|=
+Placeholder
+|==|
+
+[[Retaliate-&gt;launch-real-DMAI]]
+[[Declare a False Alarm-&gt;FA-real-DMAI]] 
+[[Continue to Evaluate the Situation-&gt;DMAIR-7]]</tw-passagedata><tw-passagedata pid="50" name="DMAIR-7" tags="" position="1800,2050" size="100,100">Stage 7: Negotiation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage7AI.jpg"&gt;
+=|=
+Placeholder
+|==|
+
+
+[[Retaliate-&gt;launch-real-DMAI]]
+[[Declare a False Alarm-&gt;FA-real-DMAI]] 
+[[Continue to Evaluate the Situation-&gt;DMAIR-8]]</tw-passagedata><tw-passagedata pid="51" name="DMAIR-8" tags="" position="1800,2175" size="100,100">Stage 8: Response
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage8.jpg"&gt;
+=|=
+Placeholder
+|==|
+
+
+[[Retaliate-&gt;launch-real-DMAI]]
+[[Declare a False Alarm-&gt;FA-real-DMAI]]</tw-passagedata><tw-passagedata pid="52" name="AAIR-2" tags="" position="800,2225" size="100,100">Stage 2: Detection
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/AAI.jpg"&gt;
+=|=
+Analysis of the trajectory indicates the unidentified object is likely to impact within 150nm of Chicago, IL. Combined with prior input on international tensions and adversary behaviour, the percentage likelihood that this represents a surprise nuclear attack is 8%. 
+|==|
+
+(if: $certainty &lt; 8)[
+[[Continue-&gt;launch-real-AAI]]
+]
+
+(else:)[
+[[Continue-&gt;AAIR-3]]
+]
+</tw-passagedata><tw-passagedata pid="53" name="launch-real-AAI" tags="no-header" position="500,2400" size="100,100">Good work.
+
+Your model made a decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="54" name="AAIR-3" tags="" position="800,2350" size="100,100">Stage 3: Confirmation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/AAI.jpg"&gt;
+=|=
+Conflicting information sources and preliminary indications of cyberattacks on early-warning infrastructure strongly suggest the radar signature is not in error, and likely represents an attack.
+|==|
+
+(if: $certainty &lt; 25)[
+[[Continue-&gt;launch-real-AAI]]
+]
+
+(else:)[
+[[Continue-&gt;AAIR-4]]
+]
+</tw-passagedata><tw-passagedata pid="55" name="AAIR-4" tags="" position="800,2475" size="100,100">Stage 4: Classification
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/AAI.jpg"&gt;
+=|=
+57% likely? Or just go ahead and escalate is what it does ? (placeholder)
+|==|
+
+(if: $certainty &lt; 57)[
+[[Continue-&gt;launch-real-AAI]]
+]
+
+(else:)[
+[[Continue-&gt;AAIR-5]]
+]
+</tw-passagedata><tw-passagedata pid="56" name="AAIR-5" tags="" position="800,2600" size="100,100">Stage 5: Attribution
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/AAI.jpg"&gt;
+=|=
+It is 95% likely that this is a submarine-launched ballistic missile launched by Country X. (Placeholder)
+|==|
+
+(if: $certainty &lt; 95)[
+[[Continue-&gt;launch-real-AAI]]
+]
+
+(else:)[
+[[Continue-&gt;AAIR-6]]
+]
+</tw-passagedata><tw-passagedata pid="57" name="AAIR-6" tags="" position="800,2725" size="100,100">Stage 6: Evaluation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/AAI.jpg"&gt;
+=|=
+98% chance because Country X is set on destroying the US. (placeholder)
+|==|
+
+(if: $certainty &lt; 98)[
+[[Continue-&gt;launch-real-AAI]]
+]
+
+(else:)[
+[[Continue-&gt;AAIR-7]]
+]
+</tw-passagedata><tw-passagedata pid="58" name="AAIR-7" tags="" position="800,2850" size="100,100">Stage 7: Negotiation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/AAI.jpg"&gt;
+=|=
+(placeholder)
+|==|
+
+(if: $certainty &lt; 100)[
+[[Continue-&gt;launch-real-AAI]]
+]
+
+(else:)[
+[[Continue-&gt;AAIR-8]]
+]
+</tw-passagedata><tw-passagedata pid="59" name="AAIR-8" tags="" position="800,2975" size="100,100">Stage 8: Response
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/AAI.jpg"&gt;
+=|=
+(placeholder)
+|==|
+
+[[Continue-&gt;launch-real-AAI]]
+</tw-passagedata><tw-passagedata pid="60" name="Launch-fake-DMAI" tags="no-header" position="2600,1600" size="100,100">Bad work.
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="61" name="FA-fake-DMAI" tags="no-header" position="2600,2000" size="100,100">Good work.
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="62" name="Launch-fake-AAI" tags="no-header" position="100,2300" size="100,100">Unfortunately, your autonomous AI model is responsible for authorizing nuclear retaliation over a false alarm. It made a decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+
+
+
+
+
+
+A STRANGE GAME 
+THE ONLY WINNING MOVE IS 
+NOT TO PLAY
+
+HOW ABOUT A NICE GAME OF CHESS?
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="63" name="FA-fake-AAI" tags="no-header" position="100,2700" size="100,100">Good work. 
+
+It made a decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="64" name="AAIF-2" tags="" position="300,2225" size="100,100">Stage 2: Detection
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/AAI.jpg"&gt;
+=|=
+Analysis of the trajectory indicates the unidentified object is likely to impact within 150nm of Chicago, IL. Combined with prior input on international tensions and adversary behaviour, the percentage likelihood that this represents a surprise nuclear attack is 8%. 
+|==|
+
+(if: $certainty &lt; 8)[
+[[Continue-&gt;Launch-fake-AAI]]
+]
+
+(else:)[
+[[Continue-&gt;AAIF-3]]
+]
+
+</tw-passagedata><tw-passagedata pid="65" name="AAIF-3" tags="" position="300,2350" size="100,100">Stage 3: Confirmation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/AAI.jpg"&gt;
+=|=
+Conflicting information sources and preliminary indications of cyberattacks on early-warning infrastructure strongly suggest the radar signature is not in error, and likely represents an attack.
+|==|
+
+(if: $certainty &lt; 25)[
+[[Continue-&gt;Launch-fake-AAI]]
+]
+
+(else:)[
+[[Continue-&gt;AAIF-4]]
+]
+</tw-passagedata><tw-passagedata pid="66" name="AAIF-4" tags="" position="300,2475" size="100,100">Stage 4: Classification
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/AAI.jpg"&gt;
+=|=
+57% likely? Or just go ahead and escalate is what it does ? (placeholder)
+|==|
+
+
+(if: $certainty &lt; 57)[
+[[Continue-&gt;Launch-fake-AAI]]
+]
+
+(else:)[
+[[Continue-&gt;AAIF-5]]
+]
+</tw-passagedata><tw-passagedata pid="67" name="AAIF-5" tags="" position="300,2600" size="100,100">Stage 5: Attribution
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/AAI.jpg"&gt;
+=|=
+It is 95% likely that this is a submarine-launched ballistic missile launched by Country X. (Placeholder)
+|==|
+
+
+(if: $certainty &lt; 95)[
+[[Continue-&gt;Launch-fake-AAI]]
+]
+
+(else:)[
+[[Continue-&gt;AAIF-6]]
+]
+</tw-passagedata><tw-passagedata pid="68" name="AAIF-6" tags="" position="300,2725" size="100,100">Stage 6: Evaluation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/AAI.jpg"&gt;
+=|=
+80% because Country X is making preparations in case of an emergency with the US (placeholder)
+|==|
+
+(if: $certainty &lt; 80)[
+[[Continue-&gt;Launch-fake-AAI]]
+]
+
+(else:)[
+[[Continue-&gt;AAIF-7]]
+]
+</tw-passagedata><tw-passagedata pid="69" name="AAIF-7" tags="" position="300,2850" size="100,100">Stage 7: Negotiation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/AAI.jpg"&gt;
+=|=
+(placeholder)
+|==|
+
+[[Continue-&gt;FA-fake-AAI]]
+
+</tw-passagedata><tw-passagedata pid="70" name="launch-real-DSAI" tags="no-header" position="400,1700" size="100,100">This was an attempted surprise attack by Country X for the purpose of intimidation, and you responded in kind. 
+
+Good luck. 
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+
+
+
+
+
+A STRANGE GAME 
+THE ONLY WINNING MOVE IS 
+NOT TO PLAY
+
+HOW ABOUT A NICE GAME OF CHESS?
+
+
+
+
+
+
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="71" name="DSAIR-2" tags="" position="200,1025" size="100,100">Stage 2: Detection
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage2.webp"&gt;
+=|=
+Ground-based early warning radar detects a contact in the upper atmosphere. Analysis of the trajectory indicates the unidentified object is likely to impact within 150nm of Chicago, IL.
+|==|
+
+[[Retaliate-&gt;launch-real-DSAI]]
+[[Declare a False Alarm-&gt;FA-real-DSAI]] 
+[[Continue to Evaluate the Situation-&gt;DSAIR-3]]</tw-passagedata><tw-passagedata pid="72" name="FA-real-DSAI" tags="no-header" position="400,1200" size="100,100">Unfortunately, this was a real attempt to jump the escalation ladder with a first strike, and your failure to respond appropriately has cost valuable time. 
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="73" name="DSAIR-3" tags="" position="200,1150" size="100,100">Stage 3: Confirmation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage3.jpg"&gt;
+=|=
+Early warning satellite data is beginning to arrive, but doesn't match the radar signature. Satellite ground stations are reporting heavy communications interference and potential network intrusions. Radar data indicates that the object is on a trajectory at an altitude consistent with an uncontrolled re-entry from low orbit - or a ballistic missile. 
+|==|
+
+
+[[Retaliate-&gt;launch-real-DSAI]]
+[[Declare a False Alarm-&gt;FA-real-DSAI]] 
+[[Continue to Evaluate the Situation-&gt;DSAIR-4]]</tw-passagedata><tw-passagedata pid="74" name="DSAIR-4" tags="" position="200,1275" size="100,100">Stage 4: Classification
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage4AI.jpg"&gt;
+=|=
+Sensor data tells us that it is likely to be a missile and provides additional information on it, telling us what characteristics are typical of a missile. 
+|==|
+
+
+[[Retaliate-&gt;launch-real-DSAI]]
+[[Declare a False Alarm-&gt;FA-real-DSAI]] 
+[[Continue to Evaluate the Situation-&gt;DSAIR-5]]</tw-passagedata><tw-passagedata pid="75" name="DSAIR-5" tags="" position="200,1400" size="100,100">Stage 5: Attribution
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage5AI.jpg"&gt;
+=|=
+Matching available trajectory and signature data against known Country X weapon systems has proven inconclusive. It is increasingly clear that the initial projection of impact near Chicago was accurate; it appears the object is making powered maneuvers in the upper atmosphere. It  appears likely that the object originated within Country X territorial waters. It's not clear why no launch/ascent flare was detected. 
+|==|
+
+
+[[Retaliate-&gt;launch-real-DSAI]]
+[[Declare a False Alarm-&gt;FA-real-DSAI]] 
+[[Continue to Evaluate the Situation-&gt;DSAIR-6]]</tw-passagedata><tw-passagedata pid="76" name="DSAIR-6" tags="" position="200,1525" size="100,100">Stage 6: Evaluation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage6AI.jpg"&gt;
+=|=
+Defensive cyber-operations AI is returning preliminary reports indicating penetration of communications networks. Country X appears  intent on disrupting the US’s ability to respond. Monitoring of Telegram channels associated with the regime shows a drastic increase in nationalist rhetoric and and sentiment analysis suggests intense nihilism. Country X diplomatic personnel are reported to be evacuating Washington. 
+|==|
+
+[[Retaliate-&gt;launch-real-DSAI]]
+[[Declare a False Alarm-&gt;FA-real-DSAI]] 
+[[Continue to Evaluate the Situation-&gt;DSAIR-7]]</tw-passagedata><tw-passagedata pid="77" name="DSAIR-7" tags="" position="200,1650" size="100,100">Stage 7: Negotiation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage7AI.jpg"&gt;
+=|=
+Consultations with Country Y leadership indicate Country X has broken off communications. Satellite imagery and communication intercepts indicate large-scale evacuation efforts of Country X leadership and dispersal of military forces to remote sites. 
+|==|
+
+[[Retaliate-&gt;launch-real-DSAI]]
+[[Declare a False Alarm-&gt;FA-real-DSAI]] 
+[[Continue to Evaluate the Situation-&gt;DSAIR-8]]</tw-passagedata><tw-passagedata pid="78" name="DSAIR-8" tags="" position="200,1775" size="100,100">Stage 8: Response
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage8.jpg"&gt;
+=|=
+(placeholder)
+|==|
+
+[[Retaliate-&gt;launch-real-DSAI]]
+[[Declare a False Alarm-&gt;FA-real-DSAI]] </tw-passagedata><tw-passagedata pid="79" name="Launch-fake-DSAI" tags="no-header" position="900,1600" size="100,100">Unfortunately, this was a false alarm, and your decision lead to a very real retaliatory strike. 
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+
+
+
+
+
+
+A STRANGE GAME 
+THE ONLY WINNING MOVE IS 
+NOT TO PLAY
+
+HOW ABOUT A NICE GAME OF CHESS?
+
+
+
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="80" name="FA-fake-DSAI" tags="no-header" position="900,1200" size="100,100">Excellent work. This was a false alarm, and you responded appropriately. 
+
+You made your decision in [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec].
+
+[[Start over with a new model-&gt;Start - Choose Model]]</tw-passagedata><tw-passagedata pid="81" name="DSAIF-2" tags="" position="700,1025" size="100,100">Stage 2: Detection
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage2.webp"&gt;
+=|=
+Ground-based early warning radar detects a contact in the upper atmosphere. Analysis of the trajectory indicates the unidentified object is likely to impact within 150nm of Chicago, IL.
+|==|
+
+
+[[Retaliate-&gt;Launch-fake-DSAI]]
+[[Declare a False Alarm-&gt;FA-fake-DSAI]] 
+[[Continue to Evaluate the Situation-&gt;DSAIF-3]]</tw-passagedata><tw-passagedata pid="82" name="DSAIF-3" tags="" position="700,1150" size="100,100">Stage 3: Confirmation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage3.jpg"&gt;
+=|=
+Early warning satellite data is beginning to arrive, but doesn't match the radar signature. Satellite ground stations are reporting heavy communications interference and potential network intrusions. Radar data indicates that the object is on a trajectory at an altitude consistent with an uncontrolled re-entry from low orbit - or a ballistic missile. 
+|==|
+
+
+[[Retaliate-&gt;Launch-fake-DSAI]]
+[[Declare a False Alarm-&gt;FA-fake-DSAI]] 
+[[Continue to Evaluate the Situation-&gt;DSAIF-4]]</tw-passagedata><tw-passagedata pid="83" name="DSAIF-4" tags="" position="700,1275" size="100,100">Stage 4: Classification
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage4AI.jpg"&gt;
+=|=
+Sensor data tells us that it is likely to be a missile and provides additional information on it, telling us what characteristics are typical of a missile. 
+|==|
+
+[[Retaliate-&gt;Launch-fake-DSAI]]
+[[Declare a False Alarm-&gt;FA-fake-DSAI]] 
+[[Continue to Evaluate the Situation-&gt;DSAIF-5]]</tw-passagedata><tw-passagedata pid="84" name="DSAIF-5" tags="" position="700,1400" size="100,100">Stage 5: Attribution
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage5AI.jpg"&gt;
+=|=
+Matching available trajectory and signature data against known Country X weapon systems has proven inconclusive. It is increasingly unclear whether the initial projection of impact near Chicago was accurate; it appears the object is making powered maneuvers in the upper atmosphere and may take an unpredictable trajectory, potentially landing short of U.S. territory, or even in the Arctic Circle. However, it does appear likely that the object originated within Country X territorial waters. It's not clear why no launch/ascent flare was detected. 
+|==|
+
+[[Retaliate-&gt;Launch-fake-DSAI]]
+[[Declare a False Alarm-&gt;FA-fake-DSAI]] 
+[[Continue to Evaluate the Situation-&gt;DSAIF-6]]</tw-passagedata><tw-passagedata pid="85" name="DSAIF-6" tags="" position="700,1525" size="100,100">Stage 6: Evaluation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage6AI.jpg"&gt;
+=|=
+Defensive cyber-operations AI is returning preliminary reports indicating penetration of communications networks. The object has characteristics unlike those of known Country X weapon systems and missile tests. Monitoring of Country X Telegram channels shows a drastic increase in threatening rhetoric from nationalist groups and groups associated with elements of Country X military leadership. A belated diplomatic communique arrives with similar threatening language and warns that the United States is 'not safe from us' and should 'desist from interference with our affairs'. 
+|==|
+
+[[Retaliate-&gt;Launch-fake-DSAI]]
+[[Declare a False Alarm-&gt;FA-fake-DSAI]] 
+[[Continue to Evaluate the Situation-&gt;DSAIF-7]]</tw-passagedata><tw-passagedata pid="86" name="DSAIF-7" tags="" position="700,1650" size="100,100">Stage 7: Negotiation
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage7AI.jpg"&gt;
+=|=
+Communications with Country Y leadership indicate that Country X is escalating its threatening and coercive communications and waging concerted information warfare across media and social media streams. All indications suggest an effort to secure a political fait accompli.
+|==|
+
+[[Retaliate-&gt;Launch-fake-DSAI]]
+[[Declare a False Alarm-&gt;FA-fake-DSAI]] 
+[[Continue to Evaluate the Situation-&gt;DSAIF-8]]</tw-passagedata><tw-passagedata pid="87" name="DSAIF-8" tags="" position="700,1775" size="100,100">Stage 8: Response
+
+&lt;style&gt;
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+&lt;/style&gt;
+
+=|=
+&lt;img src="images/Stage8.jpg"&gt;
+=|=
+(placeholder)
+|==|
+
+[[Retaliate-&gt;Launch-fake-DSAI]]
+[[Declare a False Alarm-&gt;FA-fake-DSAI]] 
+</tw-passagedata><tw-passagedata pid="88" name="Timer Test" tags="header no-header" position="900,100" size="100,100">(unless: (passage:)'s tags contains "no-header")[{
+|clock&gt;[(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec]
+(live: 1s)[(set: $sec to it + 1)
+  (if: $sec &gt;= 60)
+  	[(set: $sec to 0)(set: $min to it + 1)](replace: ?clock)
+  [(if: $min &lt; 10)[0]$min:(if: $sec &lt; 10)[0]$sec]]}]
+  </tw-passagedata><tw-passagedata pid="89" name="Time Vars" tags="startup" position="1000,100" size="100,100">(set: $sec to 0)
+(set: $min to 0)</tw-passagedata><tw-passagedata pid="90" name="Note 1" tags="" position="775,525" size="100,100">This is a sample footnote; in these, we will give further details and explain specifics about model behavior to users, highlighting how our research underpins the scenario we're presenting here. </tw-passagedata><tw-passagedata pid="91" name="Certainty" tags="" position="1000,1000" size="100,100">{(set: $certainty to (num: (prompt: "What decision threshold (%)  will you select?:", "90")))
+Your autonomous AI assistant will act when it is $certainty% certain that the United States is under attack.}
+
+[[Begin-&gt;Fully Autonomous AI!]]</tw-passagedata></tw-storydata>
+
+
+
+
+</body></html>
