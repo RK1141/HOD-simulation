@@ -1,0 +1,2 @@
+The code for the game is House of Dynamite Code.htm. 
+To play the live website, go to this link: https://rk1141.github.io/HOD-simulation/
