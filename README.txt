@@ -18,4 +18,4 @@ Prototype Code:
   [Prototype Code.htm] The raw HTM code exported from Twine that contains the game's underlying functionality.
   [index.html] The HTML code for the compiled game that gets loaded by the Live Website Prototype
 
-Live Website Prototype: https://rk1141.github.io/HOD-simulation/
+Live Website Prototype: https://rk1141.github.io/HOD-simulation/ the game as an interactive website
