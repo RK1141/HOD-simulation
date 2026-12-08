@@ -14,6 +14,8 @@ Game Material Folder: Additional content that could be incorporated into the gam
 
 Images Folder: All the images that were used in the prototype
 
-Prototype Code: [Prototype Code.htm] The raw HTML code exported from Twine that contains the game's underlying functionality.
+Prototype Code: 
+  [Prototype Code.htm] The raw HTM code exported from Twine that contains the game's underlying functionality.
+  [index.html] The HTML code for the compiled game that gets loaded by the Live Website Prototype
 
 Live Website Prototype: https://rk1141.github.io/HOD-simulation/
