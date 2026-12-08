@@ -1,4 +1,4 @@
-This directory includes:
+This repository includes:
 
 One-Page Summary: An overview of the project, including its objectives, scope, and key outcomes.
 
@@ -8,9 +8,11 @@ Twine Game Documentation: An explanation of the minimum viable product (MVP), in
 
 Final Roadmap: A proposed series of next steps for ARI to consider if it wishes to further develop and implement the game in the future.
 
-Storyboard Table: An Excel spreadsheet outlining the game's structure, including the proposed text and images for each screen, along with the supporting research.
+Storyboard Table: An Excel spreadsheet outlining the game's structure, including the proposed text and images sources for each screen, along with the supporting research.
 
-Game Material: Additional content that could be incorporated into the game in the future, as referenced in the Storyboard Table.
+Game Material Folder: Additional content that could be incorporated into the game in the future, as referenced in the Storyboard Table.
+
+Images Folder: All the images that were used in the prototype
 
 Prototype Code: [Prototype Code.htm] The raw HTML code exported from Twine that contains the game's underlying functionality.
 
